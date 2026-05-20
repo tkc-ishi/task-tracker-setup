@@ -1,0 +1,35 @@
+---
+id: {{TASK_ID}}
+title: {{TASK_TITLE}}
+status: 進行中
+created: {{CREATED_DATE}}
+updated: {{UPDATED_DATE}}
+# 関係性スタイルに応じて以下を差し替えること：
+# - シンプル: related: []
+# - 意味付き: prerequisite: [], related: [], conflict: []
+related: []
+---
+
+# {{TASK_ID}}: {{TASK_TITLE}}
+
+## 概要
+
+{{TASK_SUMMARY}}
+
+## 現在の状態
+
+(1〜2文で「今どこまで進んだか」「次に何をするか」を書く)
+
+## 経緯・判断履歴
+
+(時系列で重要な判断や決定を記録)
+
+- {{CREATED_DATE}}: タスク作成
+
+## 関連情報
+
+(参考リンク、関連ファイル、ステークホルダーなど)
+
+## 次のアクション
+
+(具体的な次の一手)
